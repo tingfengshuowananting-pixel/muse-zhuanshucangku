@@ -1,1 +1,1 @@
-{"apkUrl":"https://muse.ai/files/1342986812242626/2180134702865929/5zcdrtdhahjjxi76ltwabpcn/vocamaster-v0.5.1.apk","notes":"修复底部导航卡顿与闪退；新增应用内检查更新（个人档案 → 设置）。覆盖安装，学习进度不会丢。","versionCode":8,"versionName":"0.5.1"}
+{"versionCode":9,"versionName":"0.6.0","apkUrl":"https://muse.ai/files/1342986812242626/1153052297532660/yvit0qae7se098n3d2lbnpxv/vocamaster-v0.6.0.apk","apkSize":69637361,"notes":"测试范围细分（今日/昨日/近3天/近7天/自定义日期）；词库扩至4500条；图片匹配高亮当前目标；导航与交互动效升级"}
