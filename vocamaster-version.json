@@ -1,1 +1,1 @@
-{"versionCode":9,"versionName":"0.6.0","apkUrl":"https://muse.ai/files/1342986812242626/1153052297532660/yvit0qae7se098n3d2lbnpxv/vocamaster-v0.6.0.apk","apkSize":69637361,"notes":"测试范围细分（今日/昨日/近3天/近7天/自定义日期）；词库扩至4500条；图片匹配高亮当前目标；导航与交互动效升级"}
+{"apkUrl":"https://muse.ai/files/1342986812242626/2386588088842074/fs29mxif8dplx4j8f8wm24v9/vocamaster-v0.6.1.apk","notes":"新增设置：学完单词、答完题后自动播放读音（个人档案 → 设置，可开关，默认开）。覆盖安装，学习进度不会丢。","versionCode":10,"versionName":"0.6.1"}
